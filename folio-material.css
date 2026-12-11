@@ -27,4 +27,4 @@
 .folio-footer:before{content:'';position:absolute;inset:4px -4px -1px;z-index:-1;pointer-events:none;background:#f2e4c8;opacity:.94;filter:blur(8px)}
 @media(min-width:1800px){.bookmark-links{font-size:14px}.bookmark-links summary{min-height:36px}.bookmark-links>.social-links{width:270px}.bookmark-links .social-links a{font-size:13px}}
 @media(max-width:800px){.catalog-person.loose-bookmark{width:165px;height:auto;padding:0;gap:0;margin:12px auto 8px}.loose-bookmark .character-window{height:auto}.bookmark-links{font-size:12px;color:#315766}.bookmark-links summary{border-color:#31576655;min-height:38px}.bookmark-links summary:hover{color:#123f4e}.bookmark-links>.social-links{position:relative;top:auto;left:50%;transform:translateX(-50%);width:240px;margin:5px 0 0;padding:12px;gap:7px}.bookmark-links .social-links a{font-size:11px;min-height:36px}.folio-page{background-size:100% 100%}}
-@media(prefers-reduced-motion:reduce){.bookmark-links summary:after{transition:none}}
+.static-ocean .bookmark-links summary:after{transition:none}

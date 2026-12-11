@@ -43,6 +43,6 @@
  }
  window.geneBook={turn,cancel:finish,inspect:()=>active?{turning:true,progress:active.progress,direction:active.direction,slices:12}:{turning:false}};
  addEventListener('resize',finish);document.getElementById('motion-toggle').addEventListener('click',finish);
- matchMedia('(prefers-reduced-motion:reduce)').addEventListener('change',finish);
+ // Only the explicit mode switch and visibility/viewport changes cancel a turn.
  document.addEventListener('visibilitychange',()=>{if(document.hidden)finish();});
 })();

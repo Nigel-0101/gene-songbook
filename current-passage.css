@@ -20,5 +20,3 @@
  .continuous-passage.static-ocean .env-cove{mask:none;-webkit-mask:none}
  .continuous-passage.static-ocean .passage-bridge{display:none}
 }
-
-@media(prefers-reduced-motion:reduce){.passage-bridge{display:none!important}}

@@ -31,4 +31,4 @@
 body[data-environment="garden"] .ocean-shade{background:linear-gradient(160deg,#020e1d,#041b2a 64%,#021321)}
 .static-ocean #garden-fish,.static-ocean .launch-atmosphere,.static-ocean .opening-controls{display:none}
 @media(max-width:800px){#garden-fish,.launch-atmosphere{display:none}.opening h2{gap:.13em;font-size:46px}.opening h2 i{opacity:1;filter:none;transform:none}.opening-controls{display:none}.opening .dive-cue:before{animation:none}}
-@media(prefers-reduced-motion:reduce){#garden-fish,.launch-atmosphere,.opening-controls{display:none}.opening h2 i{opacity:1;filter:none;transform:none}.opening .dive-cue:before{animation:none}}
+.static-ocean .opening h2 i{opacity:1;filter:none;transform:none}.static-ocean .opening .dive-cue:before{animation:none}

@@ -51,7 +51,7 @@
   const move=number=>{
     const next=Math.max(1,Math.min(Math.ceil(filtered().length/size)||1,Number(number)||1));if(next===page)return;
     const direction=next>page?'forward':'backward';
-    const still=matchMedia('(max-width:800px)').matches||window.geneJourney?.getState().static||matchMedia('(prefers-reduced-motion:reduce)').matches;
+    const still=matchMedia('(max-width:800px)').matches||window.geneJourney?.getState().static;
     const previous=snapshot();page=next;render();window.geneJourney?.resetSongs();
     if(!still)window.geneBook?.turn({reader:list,previous,current:snapshot(),direction});
   };

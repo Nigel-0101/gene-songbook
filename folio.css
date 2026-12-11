@@ -55,7 +55,7 @@
  .catalog-person.loose-bookmark{position:relative;inset:auto;align-self:center;order:1;width:190px;height:390px;transform:rotate(-3deg);opacity:1;padding:0 20px 17px;filter:drop-shadow(4px 8px 6px #183c4933);margin:15px 0 8px;gap:2px}.loose-bookmark .person-caption h2{font-size:25px}.loose-bookmark .character-window{height:auto;min-height:0}.loose-bookmark .social-links{display:flex;gap:1px}.loose-bookmark .social-platform>div{display:grid;grid-template-columns:1fr 1fr;gap:4px}.loose-bookmark .social-links a{font-size:9px;min-height:28px;padding:3px 0;gap:3px}.loose-bookmark .platform-logo{width:12px;height:12px}.book-turn,.book-turn-shadow,.book-turn-underlay{display:none}
 }
 @media(min-width:2200px){.catalog-person.loose-bookmark{height:min(calc(var(--folio-width)/1.64*.84),calc(var(--bookmark-width)*2.5))}}
-@media(prefers-reduced-motion:reduce){.cover-front:after{animation:none}.book-turn,.book-turn-shadow{display:none}}
+.static-ocean .book-turn,.static-ocean .book-turn-shadow{display:none}
 
 /* The live jump field and its inert turn copies keep identical number metrics. */
 .folio-page-jump{font-variant-numeric:tabular-nums;flex-shrink:0}

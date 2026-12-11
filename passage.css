@@ -15,4 +15,4 @@
 .passage-controls small{font-size:11px}.passage-controls button{font:inherit;color:inherit;background:#eef6e2ef;border:1px solid #f7ffefaa;padding:8px 15px;min-height:36px;border-radius:45% 46% 40% 43% / 15% 19% 17% 18%;cursor:pointer}
 .passage-controls button:focus-visible{outline:2px solid #246c80;outline-offset:4px}
 .static-ocean .stage>#jelly-life,.static-ocean .passage-controls{display:none}
-@media(max-width:800px),(prefers-reduced-motion:reduce){.stage>#jelly-life,.passage-controls{display:none}}
+@media(max-width:800px){.stage>#jelly-life,.passage-controls{display:none}}

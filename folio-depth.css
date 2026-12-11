@@ -51,5 +51,5 @@
 @media(min-width:1800px){.catalog-panel{--bookmark-overlap:calc(var(--folio-width)*.044)}.bookmark-tail{padding:32px 22px 30px}.bookmark-tail .social-links a{min-height:38px}}
 @media(min-width:801px) and (max-height:700px){.catalog-panel{--bookmark-width:clamp(125px,11.7vw,160px)}.bookmark-tail{padding:17px 10px 17px}.bookmark-tail .social-links a{font-size:10px;min-height:28px}.book-scroll-note{top:calc(100% + var(--block-depth) + 5px)}}
 @media(max-width:800px){.book-volume{display:none}.bound-book{rotate:none}.catalog-person.loose-bookmark{left:auto;top:auto;width:196px;height:auto;transform:rotate(-2deg);margin:12px auto 8px}.bookmark-tail{padding:22px 14px 23px}.bookmark-tail .social-links a{font-size:10px;min-height:40px}.folio-page{filter:drop-shadow(0 3px 0 #bca981) drop-shadow(0 4px 0 #1b4350);margin-bottom:12px}.folio-page:after{display:block;background:linear-gradient(90deg,#7c65441a,transparent 15%,#fff7e514 75%,#765b3125);inset:0;width:auto}}
-@media(prefers-reduced-motion:reduce){.bound-book{rotate:none}.book-scroll-note span{animation:none}.bookmark-tail .social-links a{transition:none}}
+.static-ocean .bound-book{rotate:none}.static-ocean .book-scroll-note span{animation:none}.static-ocean .bookmark-tail .social-links a{transition:none}
 @media(max-width:800px){.folio-left .folio-footer{padding-left:0}}
